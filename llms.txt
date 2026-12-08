@@ -1,0 +1,57 @@
+# Axe Labs
+
+> Axe Labs tests popular trading strategies and AI-written trading bots on years of gold (XAUUSD) price data and publishes the full results, including the losing ones. It also makes Gold Axe, an expert advisor (trading robot) for MetaTrader 5 and MetaTrader 4 built only for gold. Axe Labs is a product of Transive Pty Ltd (Australia).
+
+All results on this site are hypothetical backtests, not live trading. Past results do not guarantee future results. Nothing here is financial advice. Trading gold and other leveraged products is high risk.
+
+## Gold Axe (MT5 and MT4 expert advisor for gold)
+
+- [Gold Axe home page](https://axelabs.pro/): what the EA does, safety rules, backtest curve, live signal, price and FAQ.
+- Built only for XAUUSD on the M5 chart. Every trade has a real stop loss. No martingale, no grid. No trades held over the weekend.
+- Built-in daily loss limit and maximum drawdown stop that the user sets to their prop firm's rules.
+- Price: US$299 one-time launch price on the MQL5 Market (MT5 or MT4), rising by $100 every 10 copies sold. A free demo runs in the MT5 Strategy Tester.
+- [Gold Axe for MT5 on MQL5 Market](https://www.mql5.com/en/market/product/210630)
+- [Gold Axe for MT4 on MQL5 Market](https://www.mql5.com/en/market/product/210655)
+- [Live signal on MQL5 Signals](https://www.mql5.com/en/signals/2401065)
+- [Video: Gold Axe EA Explained](https://www.youtube.com/watch?v=4YHBg6v3JnA)
+
+## Strategy tests (gold, XAUUSD)
+
+- [All strategy tests](https://axelabs.pro/tests/)
+- [We backtested 5 viral trading strategies on 6 years of gold](https://axelabs.pro/tests/viral-gold-strategies/): Five popular YouTube strategies coded into bots and run on six years of gold, after costs.
+- [Claude vs ChatGPT vs Gemini vs Grok: which AI builds the best gold bot?](https://axelabs.pro/tests/ai-trading-bots/): Claude, ChatGPT, Gemini and Grok each wrote a gold bot from the same prompt. We tested all four on 16 years.
+- [Do trendlines work on gold? We tested them on 15 years](https://axelabs.pro/tests/trendline-strategy-gold/): Trendline bounces and breakouts, drawn by code, tested on 15 years of hourly gold.
+- [Harry Sharp's "70% win rate" strategy tested on 15 years of gold](https://axelabs.pro/tests/harry-sharp-70-win-rate-strategy/): Harry Sharp's three-step "70% win rate" day trading strategy, coded as taught and run on 15 years of gold.
+- [5 trading gurus vs Claude: only 1 strategy survived on gold](https://axelabs.pro/tests/5-trading-gurus-vs-claude/): Five viral strategies coded as taught, run on six years of gold, then checked against random entries. One passed both tests.
+
+## Guides
+
+- [All guides](https://axelabs.pro/guides/)
+- [What is a good profit factor?](https://axelabs.pro/guides/good-profit-factor/): Gross profit divided by gross loss. What counts as good, and why trade count, costs and unseen years matter more than the number.
+- [How to backtest an EA in MT5](https://axelabs.pro/guides/how-to-backtest-an-ea/): Step by step in the MT5 Strategy Tester: data quality, real costs, unseen years, a luck check and what to read in the report.
+- [How to choose the best gold EA for MT5 and MT4](https://axelabs.pro/guides/best-gold-ea-mt5/): There is no single best gold EA. How to compare them: real stop loss, no martingale or grid, honest tests, costs and a free demo.
+- [Martingale and grid EAs vs a real stop loss](https://axelabs.pro/guides/martingale-grid-vs-stop-loss/): Why martingale and grid EAs show smooth curves and high win rates, how one move wipes them out, and why a real stop loss is safer.
+- [Is a gold EA profitable?](https://axelabs.pro/guides/is-gold-ea-profitable/): Some are, most are not. What our gold tests show, why most EAs fail after costs and on new years, and how to check one before you buy.
+- [Using a gold EA on a prop firm account](https://axelabs.pro/guides/gold-ea-prop-firms/): Daily loss limits, max drawdown, news and weekend rules. What a gold EA needs to pass a prop firm challenge, and how to size the risk.
+- [What is drawdown in trading?](https://axelabs.pro/guides/what-is-drawdown/): The drop from a peak to a low. How MT5 measures it, why losses need bigger gains to recover, and how risk per trade sets it.
+- [How to download and install an EA in MetaTrader 4 and 5](https://axelabs.pro/guides/how-to-install-ea-metatrader/): Download an EA from the MQL5 Market or a file, install it in MT4 or MT5, turn on algo trading and check it is really running.
+- [Do you need a VPS for an EA on MT4 or MT5?](https://axelabs.pro/guides/vps-for-mt4-mt5/): An EA only trades while MetaTrader is open. What a VPS does, when you need one, where it should be and what specs are enough.
+- [Risk per trade and lot size on gold, explained](https://axelabs.pro/guides/risk-per-trade-lot-size/): How to turn a risk % into a lot size on gold, with worked examples, small-account limits and how losing streaks add up.
+- [Win rate vs risk:reward: which matters more?](https://axelabs.pro/guides/win-rate-vs-risk-reward/): A 35% win rate can make money and an 80% win rate can lose. How win rate, risk:reward and costs decide whether an EA has an edge.
+- [How to spot a forex EA scam before you buy](https://axelabs.pro/guides/how-to-avoid-ea-scams/): Guaranteed returns, unverified screenshots, hidden martingale and no demo. Red flags to check before you buy any trading EA.
+- [Gold trading bots: what they are and whether they work](https://axelabs.pro/guides/gold-trading-bot/): What a gold trading bot really is, the main types, what "AI" usually means, and what our tests show about whether they work.
+- [Free gold EAs for MT5 and MT4: are they worth it?](https://axelabs.pro/guides/free-gold-ea/): Where free gold EAs come from, the risks of "cracked" and Telegram EAs, and how to test any gold EA for free before paying.
+- [Gold scalper EAs: why most fail after costs](https://axelabs.pro/guides/gold-scalper-ea/): Gold scalper EAs make many small trades with tight stops. Why costs decide whether they work, with real results from our gold tests.
+- [XAUUSD EA setup: the broker settings that matter](https://axelabs.pro/guides/xauusd-ea-setup/): Symbol names, 2 vs 3 digits, contract size, server time and gold’s daily break. The broker details that make an XAUUSD EA trade correctly.
+- [Gold EA reviews: how to tell real from fake](https://axelabs.pro/guides/gold-ea-review/): How to read gold EA reviews without being fooled: where real reviews are, signs of fake ones, and what to check besides stars.
+- [How to trade gold on MT5, step by step](https://axelabs.pro/guides/how-to-trade-gold-mt5/): Add XAUUSD to MetaTrader 5, open a chart, place a trade with a stop loss and work out margin and lot size. Beginner steps.
+- [How to build a gold trading bot with AI](https://axelabs.pro/guides/build-gold-trading-bot-ai/): Can ChatGPT or Claude build a gold trading bot? The steps, what we found when four AIs wrote one, and why testing matters more than code.
+- [MT4 vs MT5 for a gold EA](https://axelabs.pro/guides/mt4-vs-mt5-gold-ea/): MT4 or MT5 for a gold EA? Timeframes, Strategy Tester quality, broker support and what changes for XAUUSD trading.
+- [Telegram gold trading bots: are they safe?](https://axelabs.pro/guides/gold-trading-bot-telegram/): Telegram gold bots and signal groups: how they work, the common scams, and safer ways to automate XAUUSD trading.
+- [Gold copy trading and signals vs running your own EA](https://axelabs.pro/guides/gold-copy-trading-signals/): Copying a gold trader or signal vs running your own gold EA: costs, control, the risks of copy trading and what to check first.
+- [Running a gold EA on a small account](https://axelabs.pro/guides/gold-ea-small-account/): Can you run a gold EA on $100, $250 or $500? The minimum lot problem, cent accounts, and how much you need for sensible risk.
+- [The best timeframe for a gold EA](https://axelabs.pro/guides/best-timeframe-gold-ea/): M1, M5, H1 or H4? How the timeframe changes trade count, costs and results for a gold EA, with the same strategy tested on three timeframes.
+
+## Channel
+
+- [Axe Labs on YouTube](https://www.youtube.com/@AxeLabs): every test as a video.
