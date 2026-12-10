@@ -52,6 +52,7 @@ All results on this site are hypothetical backtests, not live trading. Past resu
 - [Running a gold EA on a small account](https://axelabs.pro/guides/gold-ea-small-account/): Can you run a gold EA on $100, $250 or $500? The minimum lot problem, cent accounts, and how much you need for sensible risk.
 - [The best timeframe for a gold EA](https://axelabs.pro/guides/best-timeframe-gold-ea/): M1, M5, H1 or H4? How the timeframe changes trade count, costs and results for a gold EA, with the same strategy tested on three timeframes.
 - [How to read an MT5 backtest report](https://axelabs.pro/guides/how-to-read-mt5-backtest-report/): What each line of the MT5 Strategy Tester report means, which five numbers to check first, and the warning signs sellers hope you skip.
+- [Gold trading sessions explained for EA users](https://axelabs.pro/guides/gold-trading-sessions/): When Asia, London and New York trade gold, when spreads widen, and how to check an EA’s trading hours against your broker’s server time.
 
 ## Channel
 
