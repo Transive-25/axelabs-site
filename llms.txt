@@ -56,6 +56,7 @@ All results on this site are hypothetical backtests, not live trading. Past resu
 - [Gold EA settings and set files explained](https://axelabs.pro/guides/gold-ea-settings-set-files/): What each gold EA input does, how to load and save a .set file in MT5 and MT4, and why somebody else’s settings may not suit your broker.
 - [Gold spread and swap costs explained](https://axelabs.pro/guides/gold-spread-swap-costs/): What spread, swap and commission really cost on a gold trade, when spreads widen, the triple swap day, and how to check costs in a backtest.
 - [How to forward test an EA on a demo account](https://axelabs.pro/guides/forward-test-ea-demo/): How to forward test an EA on a demo account: how long to run it, what to record, and how to compare the live results with the backtest.
+- [Best gold scalper EA MT5: how to compare them](https://axelabs.pro/guides/best-gold-scalper-ea-mt5/): How to compare gold scalper EAs on MT5: break-even win rate after costs, the tests to ask for, and the warning signs before you buy.
 
 ## Channel
 
